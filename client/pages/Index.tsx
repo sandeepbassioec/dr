@@ -14,12 +14,12 @@ export default function Index() {
       <MainNavigation />
 
       {/* Main Content Area */}
-      <div className="flex flex-1">
+      <div className="flex flex-1 relative">
         {/* Sidebar */}
         <Sidebar />
 
         {/* Main Content */}
-        <main className="flex-1 p-6 overflow-auto">
+        <main className="flex-1 p-4 md:p-6 overflow-auto lg:ml-0">
           {/* Tabs */}
           <div className="flex items-center gap-4 mb-6">
             <button className="flex items-center gap-2 px-3 py-3 bg-light-blue border-2 border-navy rounded-lg">

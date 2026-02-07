@@ -20,20 +20,20 @@ export default function Header() {
       </div>
 
       {/* Search container */}
-      <div className="bg-white px-6 py-4 flex justify-between items-center border-b">
+      <div className="bg-white px-4 md:px-6 py-4 flex flex-col md:flex-row justify-between items-start md:items-center gap-4 border-b">
         <img
           src="https://api.builder.io/api/v1/image/assets/TEMP/c6557f5d84e006dd09074bd90dd4889a071c7ac0?width=604"
           alt="OEC RepairLink"
-          className="h-10"
+          className="h-8 md:h-10"
         />
-        <div className="flex items-center gap-2">
+        <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-2 w-full md:w-auto">
           <input
             type="text"
             placeholder="Search to locate a part"
-            className="w-[367px] px-2 py-1.5 border border-[#9DA3B2] bg-white text-base italic text-gray-600 placeholder:text-gray-600"
+            className="flex-1 sm:w-auto md:w-[300px] lg:w-[367px] px-2 py-1.5 border border-[#9DA3B2] bg-white text-base italic text-gray-600 placeholder:text-gray-600"
           />
           <div className="relative">
-            <select className="w-40 px-2 py-1.5 border border-[#9DA3B2] bg-white text-base text-[#3C3C3C] appearance-none pr-8">
+            <select className="w-full sm:w-40 px-2 py-1.5 border border-[#9DA3B2] bg-white text-base text-[#3C3C3C] appearance-none pr-8">
               <option>Hyundai</option>
             </select>
             <svg
@@ -49,7 +49,7 @@ export default function Header() {
               />
             </svg>
           </div>
-          <button className="px-2.5 py-1.5 bg-[#3376C3] text-white text-base">
+          <button className="px-2.5 py-1.5 bg-[#3376C3] text-white text-base whitespace-nowrap">
             Locate
           </button>
         </div>
