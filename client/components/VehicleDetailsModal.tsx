@@ -131,9 +131,7 @@ export default function VehicleDetailsModal({
                     </span>
                   </div>
                   <div>
-                    <span className="text-text-subtle">
-                      Vehicle category:{" "}
-                    </span>
+                    <span className="text-text-subtle">Vehicle category: </span>
                     <span className="text-text-default">
                       {vehicleData.vehicleCategory}
                     </span>
