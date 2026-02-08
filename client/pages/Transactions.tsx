@@ -24,7 +24,7 @@ interface Transaction {
 
 export default function Transactions() {
   const [activeTab, setActiveTab] = useState<TabType>("OPEN");
-  
+
   // Sample transaction data
   const transactions: Transaction[] = [
     {
@@ -39,7 +39,7 @@ export default function Transactions() {
       photos: 5,
       newNotes: 3,
       newPhotos: 3,
-      latestMemo: "Name"
+      latestMemo: "Name",
     },
     {
       id: "RLM: 346374",
@@ -51,7 +51,7 @@ export default function Transactions() {
       salesperson: "Name",
       notes: 4,
       photos: 5,
-      latestMemo: "Name"
+      latestMemo: "Name",
     },
     {
       id: "RLM: 346374",
@@ -63,7 +63,7 @@ export default function Transactions() {
       salesperson: "Name",
       notes: 4,
       photos: 5,
-      latestMemo: "Name"
+      latestMemo: "Name",
     },
     {
       id: "RLM: 346374",
@@ -75,7 +75,7 @@ export default function Transactions() {
       salesperson: "Name",
       notes: 4,
       photos: 5,
-      latestMemo: "Name"
+      latestMemo: "Name",
     },
     {
       id: "RLM: 346374",
@@ -87,7 +87,7 @@ export default function Transactions() {
       salesperson: "Name",
       notes: 4,
       photos: 5,
-      latestMemo: "Name"
+      latestMemo: "Name",
     },
     {
       id: "RLM: 346374",
@@ -99,7 +99,7 @@ export default function Transactions() {
       salesperson: "Name",
       notes: 4,
       photos: 5,
-      latestMemo: "Name"
+      latestMemo: "Name",
     },
     {
       id: "RLM: 346374",
@@ -111,7 +111,7 @@ export default function Transactions() {
       salesperson: "Name",
       notes: 4,
       photos: 5,
-      latestMemo: "Name"
+      latestMemo: "Name",
     },
     {
       id: "RLM: 346374",
@@ -123,7 +123,7 @@ export default function Transactions() {
       salesperson: "Name",
       notes: 4,
       photos: 5,
-      latestMemo: "Name"
+      latestMemo: "Name",
     },
     {
       id: "RLM: 346374",
@@ -135,8 +135,8 @@ export default function Transactions() {
       salesperson: "Name",
       notes: 4,
       photos: 5,
-      latestMemo: "Name"
-    }
+      latestMemo: "Name",
+    },
   ];
 
   return (
@@ -175,7 +175,9 @@ export default function Transactions() {
                   fill="#595959"
                 />
               </svg>
-              <span className="text-base text-text-default font-semibold">Transactions</span>
+              <span className="text-base text-text-default font-semibold">
+                Transactions
+              </span>
             </button>
           </div>
 
@@ -309,7 +311,7 @@ export default function Transactions() {
                   <tr
                     key={index}
                     className="border-b border-gray-border hover:bg-gray-50 cursor-pointer"
-                    onClick={() => window.location.href = '/order/346374'}
+                    onClick={() => (window.location.href = "/order/346374")}
                   >
                     <td className="px-4 py-3 text-sm text-link-blue hover:underline">
                       <Link to="/order/346374">{transaction.id}</Link>
@@ -337,12 +339,7 @@ export default function Transactions() {
                           fill="none"
                           className="text-status-positive"
                         >
-                          <circle
-                            cx="10"
-                            cy="10"
-                            r="10"
-                            fill="currentColor"
-                          />
+                          <circle cx="10" cy="10" r="10" fill="currentColor" />
                           <path
                             d="M8 12.5L5.5 10L4.5 11L8 14.5L15.5 7L14.5 6L8 12.5Z"
                             fill="white"

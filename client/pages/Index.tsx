@@ -30,7 +30,9 @@ export default function Index() {
                   fill="#5F6368"
                 />
               </svg>
-              <span className="text-base text-text-default font-semibold">Overview</span>
+              <span className="text-base text-text-default font-semibold">
+                Overview
+              </span>
             </button>
             <Link
               to="/transactions"
@@ -194,7 +196,9 @@ export default function Index() {
             {/* In Progress */}
             <div className="mb-6">
               <div className="flex justify-between items-center mb-2">
-                <h3 className="font-bold text-base text-black">In Progress (7)</h3>
+                <h3 className="font-bold text-base text-black">
+                  In Progress (7)
+                </h3>
                 <button className="flex items-center gap-1 text-link-blue font-bold text-base">
                   Manage all in progress
                   <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
@@ -236,7 +240,9 @@ export default function Index() {
             {/* Photos & Notes */}
             <div>
               <div className="flex justify-between items-center mb-2">
-                <h3 className="font-bold text-base text-black">Photos & Notes (3)</h3>
+                <h3 className="font-bold text-base text-black">
+                  Photos & Notes (3)
+                </h3>
                 <button className="flex items-center gap-1 text-link-blue font-bold text-base">
                   Manage all photos & notes
                   <svg width="24" height="24" viewBox="0 0 24 24" fill="none">

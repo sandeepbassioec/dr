@@ -36,7 +36,7 @@ export default function OrderDetails() {
       availDate: "10/16/25",
       availTime: "Am",
       reimb: "$0.00",
-      netBuyerCost: "$100.00"
+      netBuyerCost: "$100.00",
     },
     {
       eps: "3645364",
@@ -52,7 +52,7 @@ export default function OrderDetails() {
       availDate: "10/16/25",
       availTime: "Am",
       reimb: "$0.00",
-      netBuyerCost: "$100.00"
+      netBuyerCost: "$100.00",
     },
     {
       eps: "3645364",
@@ -68,7 +68,7 @@ export default function OrderDetails() {
       availDate: "10/16/25",
       availTime: "Am",
       reimb: "$0.00",
-      netBuyerCost: "$100.00"
+      netBuyerCost: "$100.00",
     },
     {
       eps: "3645364",
@@ -84,8 +84,8 @@ export default function OrderDetails() {
       availDate: "10/16/25",
       availTime: "Am",
       reimb: "$0.00",
-      netBuyerCost: "$100.00"
-    }
+      netBuyerCost: "$100.00",
+    },
   ];
 
   return (
@@ -120,7 +120,9 @@ export default function OrderDetails() {
           {/* Order Details Header */}
           <div className="mb-6">
             <div className="flex justify-between items-start mb-4">
-              <h1 className="text-2xl font-semibold text-text-default">Order Details</h1>
+              <h1 className="text-2xl font-semibold text-text-default">
+                Order Details
+              </h1>
               <div className="flex items-center gap-2">
                 <button className="flex items-center gap-1 px-3 py-2 text-link-blue border border-link-blue rounded hover:bg-light-blue">
                   <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
@@ -148,21 +150,44 @@ export default function OrderDetails() {
             {/* Transaction Status */}
             <div className="flex items-center gap-4 mb-4">
               <div className="flex items-center gap-2">
-                <span className="text-base font-semibold text-text-default">Transaction Status:</span>
+                <span className="text-base font-semibold text-text-default">
+                  Transaction Status:
+                </span>
                 <span className="inline-block px-3 py-1 rounded-full text-xs font-bold text-white bg-status-positive">
                   New
                 </span>
               </div>
-              <Link to="#" className="text-link-blue text-sm font-semibold hover:underline">
+              <Link
+                to="#"
+                className="text-link-blue text-sm font-semibold hover:underline"
+              >
                 View more details →
               </Link>
             </div>
 
             {/* Info Note */}
             <div className="flex items-start gap-2 p-3 bg-gray-100 rounded mb-4">
-              <svg width="20" height="20" viewBox="0 0 20 20" fill="none" className="mt-0.5">
-                <circle cx="10" cy="10" r="9" stroke="#595959" strokeWidth="1.5" fill="none" />
-                <path d="M10 6V10M10 14H10.01" stroke="#595959" strokeWidth="2" strokeLinecap="round" />
+              <svg
+                width="20"
+                height="20"
+                viewBox="0 0 20 20"
+                fill="none"
+                className="mt-0.5"
+              >
+                <circle
+                  cx="10"
+                  cy="10"
+                  r="9"
+                  stroke="#595959"
+                  strokeWidth="1.5"
+                  fill="none"
+                />
+                <path
+                  d="M10 6V10M10 14H10.01"
+                  stroke="#595959"
+                  strokeWidth="2"
+                  strokeLinecap="round"
+                />
               </svg>
               <p className="text-sm text-text-subtle">
                 Buyer asked to use their saved payment method for the charge
@@ -185,14 +210,29 @@ export default function OrderDetails() {
               </div>
               <div className="flex items-center gap-2">
                 <span className="text-text-subtle">Photos:</span>
-                <span className="ml-1 font-semibold text-link-blue">5 (3 new)</span>
-                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" className="text-link-blue">
-                  <path d="M9.33333 2.66667H2.66667V13.3333H13.3333V6.66667" stroke="currentColor" strokeWidth="1.5" fill="none" />
+                <span className="ml-1 font-semibold text-link-blue">
+                  5 (3 new)
+                </span>
+                <svg
+                  width="16"
+                  height="16"
+                  viewBox="0 0 16 16"
+                  fill="none"
+                  className="text-link-blue"
+                >
+                  <path
+                    d="M9.33333 2.66667H2.66667V13.3333H13.3333V6.66667"
+                    stroke="currentColor"
+                    strokeWidth="1.5"
+                    fill="none"
+                  />
                 </svg>
               </div>
               <div>
                 <span className="text-text-subtle">YMM:</span>
-                <span className="ml-2 font-semibold">2019 Ford Transit-250</span>
+                <span className="ml-2 font-semibold">
+                  2019 Ford Transit-250
+                </span>
               </div>
               <div>
                 <span className="text-text-subtle">DMS Cart #:</span>
@@ -200,16 +240,31 @@ export default function OrderDetails() {
               </div>
               <div className="flex items-center gap-2">
                 <span className="text-text-subtle">Notes:</span>
-                <span className="ml-1 font-semibold text-link-blue">4 (3 new)</span>
-                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" className="text-link-blue">
-                  <path d="M9.33333 2.66667H2.66667V13.3333H13.3333V6.66667" stroke="currentColor" strokeWidth="1.5" fill="none" />
+                <span className="ml-1 font-semibold text-link-blue">
+                  4 (3 new)
+                </span>
+                <svg
+                  width="16"
+                  height="16"
+                  viewBox="0 0 16 16"
+                  fill="none"
+                  className="text-link-blue"
+                >
+                  <path
+                    d="M9.33333 2.66667H2.66667V13.3333H13.3333V6.66667"
+                    stroke="currentColor"
+                    strokeWidth="1.5"
+                    fill="none"
+                  />
                 </svg>
               </div>
             </div>
 
             <div className="text-sm text-text-subtle mb-6">
               OOH was last updated: 06:52 AM ET on 10/08/2025{" "}
-              <button className="text-link-blue hover:underline ml-2">↻ Refresh</button>
+              <button className="text-link-blue hover:underline ml-2">
+                ↻ Refresh
+              </button>
             </div>
           </div>
 
@@ -217,7 +272,12 @@ export default function OrderDetails() {
           <div className="flex flex-wrap items-center gap-2 mb-6">
             <button className="px-4 py-2 bg-white border border-gray-border rounded hover:bg-gray-50 flex items-center gap-2">
               <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
-                <path d="M10 2C5.58 2 2 5.58 2 10C2 14.42 5.58 18 10 18C14.42 18 18 14.42 18 10C18 5.58 14.42 2 10 2Z" stroke="currentColor" strokeWidth="1.5" fill="none" />
+                <path
+                  d="M10 2C5.58 2 2 5.58 2 10C2 14.42 5.58 18 10 18C14.42 18 18 14.42 18 10C18 5.58 14.42 2 10 2Z"
+                  stroke="currentColor"
+                  strokeWidth="1.5"
+                  fill="none"
+                />
               </svg>
               <span className="text-sm">Locate Part</span>
             </button>
@@ -232,29 +292,64 @@ export default function OrderDetails() {
             <table className="w-full min-w-[1400px]">
               <thead className="bg-gray-light border-b border-gray-border">
                 <tr>
-                  <th className="px-3 py-3 text-left text-sm font-semibold text-text-default">EPS</th>
-                  <th className="px-3 py-3 text-left text-sm font-semibold text-text-default">Part #</th>
-                  <th className="px-3 py-3 text-left text-sm font-semibold text-text-default">Invoice # ⇅</th>
-                  <th className="px-3 py-3 text-left text-sm font-semibold text-text-default">Status</th>
-                  <th className="px-3 py-3 text-left text-sm font-semibold text-text-default">Program ↑</th>
-                  <th className="px-3 py-3 text-left text-sm font-semibold text-text-default">Description</th>
-                  <th className="px-3 py-3 text-left text-sm font-semibold text-text-default">Requested</th>
-                  <th className="px-3 py-3 text-left text-sm font-semibold text-text-default">On Hand</th>
-                  <th className="px-3 py-3 text-left text-sm font-semibold text-text-default">Revised Part #</th>
-                  <th className="px-3 py-3 text-left text-sm font-semibold text-text-default">Delivery Option</th>
-                  <th className="px-3 py-3 text-left text-sm font-semibold text-text-default">Avail date</th>
-                  <th className="px-3 py-3 text-left text-sm font-semibold text-text-default">Avail time</th>
-                  <th className="px-3 py-3 text-left text-sm font-semibold text-text-default">Reimb</th>
-                  <th className="px-3 py-3 text-left text-sm font-semibold text-text-default">Net Buyer Cost 🛈</th>
+                  <th className="px-3 py-3 text-left text-sm font-semibold text-text-default">
+                    EPS
+                  </th>
+                  <th className="px-3 py-3 text-left text-sm font-semibold text-text-default">
+                    Part #
+                  </th>
+                  <th className="px-3 py-3 text-left text-sm font-semibold text-text-default">
+                    Invoice # ⇅
+                  </th>
+                  <th className="px-3 py-3 text-left text-sm font-semibold text-text-default">
+                    Status
+                  </th>
+                  <th className="px-3 py-3 text-left text-sm font-semibold text-text-default">
+                    Program ↑
+                  </th>
+                  <th className="px-3 py-3 text-left text-sm font-semibold text-text-default">
+                    Description
+                  </th>
+                  <th className="px-3 py-3 text-left text-sm font-semibold text-text-default">
+                    Requested
+                  </th>
+                  <th className="px-3 py-3 text-left text-sm font-semibold text-text-default">
+                    On Hand
+                  </th>
+                  <th className="px-3 py-3 text-left text-sm font-semibold text-text-default">
+                    Revised Part #
+                  </th>
+                  <th className="px-3 py-3 text-left text-sm font-semibold text-text-default">
+                    Delivery Option
+                  </th>
+                  <th className="px-3 py-3 text-left text-sm font-semibold text-text-default">
+                    Avail date
+                  </th>
+                  <th className="px-3 py-3 text-left text-sm font-semibold text-text-default">
+                    Avail time
+                  </th>
+                  <th className="px-3 py-3 text-left text-sm font-semibold text-text-default">
+                    Reimb
+                  </th>
+                  <th className="px-3 py-3 text-left text-sm font-semibold text-text-default">
+                    Net Buyer Cost 🛈
+                  </th>
                 </tr>
               </thead>
               <tbody>
                 {orderItems.map((item, index) => (
-                  <tr key={index} className="border-b border-gray-border hover:bg-gray-50">
+                  <tr
+                    key={index}
+                    className="border-b border-gray-border hover:bg-gray-50"
+                  >
                     <td className="px-3 py-3">
-                      <button className="text-link-blue hover:underline text-sm">{item.eps}</button>
+                      <button className="text-link-blue hover:underline text-sm">
+                        {item.eps}
+                      </button>
                     </td>
-                    <td className="px-3 py-3 text-sm text-text-default">{item.partNumber}</td>
+                    <td className="px-3 py-3 text-sm text-text-default">
+                      {item.partNumber}
+                    </td>
                     <td className="px-3 py-3">
                       <select className="text-sm border border-gray-border rounded px-2 py-1">
                         <option>{item.invoice}</option>
@@ -263,30 +358,54 @@ export default function OrderDetails() {
                     <td className="px-3 py-3">
                       <div className="flex items-center gap-1">
                         <div className="w-5 h-5 rounded-full bg-status-positive flex items-center justify-center">
-                          <svg width="12" height="12" viewBox="0 0 12 12" fill="none">
-                            <path d="M5 9L2 6L3 5L5 7L9 3L10 4L5 9Z" fill="white" />
+                          <svg
+                            width="12"
+                            height="12"
+                            viewBox="0 0 12 12"
+                            fill="none"
+                          >
+                            <path
+                              d="M5 9L2 6L3 5L5 7L9 3L10 4L5 9Z"
+                              fill="white"
+                            />
                           </svg>
                         </div>
                       </div>
                     </td>
-                    <td className="px-3 py-3 text-sm text-text-default">{item.program}</td>
-                    <td className="px-3 py-3 text-sm text-text-default">{item.description}</td>
-                    <td className="px-3 py-3 text-sm text-text-default text-center">{item.requested}</td>
-                    <td className="px-3 py-3 text-sm text-text-default text-center">{item.onHand}</td>
-                    <td className="px-3 py-3 text-sm text-text-default">{item.revisedPart}</td>
+                    <td className="px-3 py-3 text-sm text-text-default">
+                      {item.program}
+                    </td>
+                    <td className="px-3 py-3 text-sm text-text-default">
+                      {item.description}
+                    </td>
+                    <td className="px-3 py-3 text-sm text-text-default text-center">
+                      {item.requested}
+                    </td>
+                    <td className="px-3 py-3 text-sm text-text-default text-center">
+                      {item.onHand}
+                    </td>
+                    <td className="px-3 py-3 text-sm text-text-default">
+                      {item.revisedPart}
+                    </td>
                     <td className="px-3 py-3">
                       <select className="text-sm border border-gray-border rounded px-2 py-1">
                         <option>{item.deliveryOption}</option>
                       </select>
                     </td>
-                    <td className="px-3 py-3 text-sm text-text-default">{item.availDate}</td>
+                    <td className="px-3 py-3 text-sm text-text-default">
+                      {item.availDate}
+                    </td>
                     <td className="px-3 py-3">
                       <select className="text-sm border border-gray-border rounded px-2 py-1">
                         <option>{item.availTime}</option>
                       </select>
                     </td>
-                    <td className="px-3 py-3 text-sm text-text-default">{item.reimb}</td>
-                    <td className="px-3 py-3 text-sm text-text-default font-semibold">{item.netBuyerCost}</td>
+                    <td className="px-3 py-3 text-sm text-text-default">
+                      {item.reimb}
+                    </td>
+                    <td className="px-3 py-3 text-sm text-text-default font-semibold">
+                      {item.netBuyerCost}
+                    </td>
                   </tr>
                 ))}
               </tbody>
@@ -299,27 +418,62 @@ export default function OrderDetails() {
             <div className="flex flex-col gap-3">
               <button className="flex items-center gap-2 px-4 py-2 text-link-blue hover:underline text-sm font-semibold">
                 <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
-                  <path d="M10 2L6.5 5.5H9V11H11V5.5H13.5L10 2Z" fill="currentColor" />
-                  <rect x="4" y="13" width="12" height="5" rx="1" stroke="currentColor" fill="none" />
+                  <path
+                    d="M10 2L6.5 5.5H9V11H11V5.5H13.5L10 2Z"
+                    fill="currentColor"
+                  />
+                  <rect
+                    x="4"
+                    y="13"
+                    width="12"
+                    height="5"
+                    rx="1"
+                    stroke="currentColor"
+                    fill="none"
+                  />
                 </svg>
                 Use Deliver Now
               </button>
               <button className="flex items-center gap-2 px-4 py-2 text-link-blue hover:underline text-sm font-semibold">
                 <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
-                  <rect x="3" y="3" width="14" height="14" rx="1" stroke="currentColor" fill="none" />
+                  <rect
+                    x="3"
+                    y="3"
+                    width="14"
+                    height="14"
+                    rx="1"
+                    stroke="currentColor"
+                    fill="none"
+                  />
                 </svg>
                 Create DMS Quote
               </button>
               <button className="flex items-center gap-2 px-4 py-2 text-link-blue hover:underline text-sm font-semibold">
                 <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
-                  <path d="M15 5L8 12L5 9" stroke="currentColor" strokeWidth="2" fill="none" />
+                  <path
+                    d="M15 5L8 12L5 9"
+                    stroke="currentColor"
+                    strokeWidth="2"
+                    fill="none"
+                  />
                 </svg>
                 Save Changes
               </button>
               <button className="flex items-center gap-2 px-4 py-2 text-status-negative hover:underline text-sm font-semibold">
                 <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
-                  <circle cx="10" cy="10" r="8" stroke="currentColor" strokeWidth="1.5" fill="none" />
-                  <path d="M7 7L13 13M13 7L7 13" stroke="currentColor" strokeWidth="1.5" />
+                  <circle
+                    cx="10"
+                    cy="10"
+                    r="8"
+                    stroke="currentColor"
+                    strokeWidth="1.5"
+                    fill="none"
+                  />
+                  <path
+                    d="M7 7L13 13M13 7L7 13"
+                    stroke="currentColor"
+                    strokeWidth="1.5"
+                  />
                 </svg>
                 Cancel Order
               </button>
@@ -344,8 +498,22 @@ export default function OrderDetails() {
                   <div className="flex items-center gap-1">
                     <span className="text-text-subtle">Transaction Fee:</span>
                     <svg width="14" height="14" viewBox="0 0 14 14" fill="none">
-                      <circle cx="7" cy="7" r="6" stroke="#595959" fill="none" />
-                      <text x="7" y="10" fontSize="10" textAnchor="middle" fill="#595959">i</text>
+                      <circle
+                        cx="7"
+                        cy="7"
+                        r="6"
+                        stroke="#595959"
+                        fill="none"
+                      />
+                      <text
+                        x="7"
+                        y="10"
+                        fontSize="10"
+                        textAnchor="middle"
+                        fill="#595959"
+                      >
+                        i
+                      </text>
                     </svg>
                   </div>
                   <span className="font-semibold">$3.00</span>
@@ -354,11 +522,27 @@ export default function OrderDetails() {
                   <div className="flex items-center gap-1">
                     <span className="text-status-negative">Surcharge Fee:</span>
                     <svg width="14" height="14" viewBox="0 0 14 14" fill="none">
-                      <circle cx="7" cy="7" r="6" stroke="#595959" fill="none" />
-                      <text x="7" y="10" fontSize="10" textAnchor="middle" fill="#595959">i</text>
+                      <circle
+                        cx="7"
+                        cy="7"
+                        r="6"
+                        stroke="#595959"
+                        fill="none"
+                      />
+                      <text
+                        x="7"
+                        y="10"
+                        fontSize="10"
+                        textAnchor="middle"
+                        fill="#595959"
+                      >
+                        i
+                      </text>
                     </svg>
                   </div>
-                  <span className="font-semibold text-status-negative">$2.00</span>
+                  <span className="font-semibold text-status-negative">
+                    $2.00
+                  </span>
                 </div>
                 <div className="flex justify-between pt-2">
                   <span className="text-lg font-bold">Total:</span>
