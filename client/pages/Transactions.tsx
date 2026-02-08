@@ -308,10 +308,11 @@ export default function Transactions() {
                 {transactions.map((transaction, index) => (
                   <tr
                     key={index}
-                    className="border-b border-gray-border hover:bg-gray-50"
+                    className="border-b border-gray-border hover:bg-gray-50 cursor-pointer"
+                    onClick={() => window.location.href = '/order/346374'}
                   >
-                    <td className="px-4 py-3 text-sm text-text-default">
-                      {transaction.id}
+                    <td className="px-4 py-3 text-sm text-link-blue hover:underline">
+                      <Link to="/order/346374">{transaction.id}</Link>
                     </td>
                     <td className="px-4 py-3 text-sm text-text-default">
                       {transaction.orderSource}

@@ -1,3 +1,5 @@
+import { Link } from "react-router-dom";
+
 interface OrderCardProps {
   shopName: string;
   ymm: string;
@@ -16,7 +18,9 @@ export default function OrderCard({ shopName, ymm, transactionId, daysAgo, hasIm
       <div className="text-base text-text-subtle">{ymm}</div>
       <div className="text-base text-text-subtle">{transactionId}</div>
       <div className="flex justify-between items-end">
-        <span className="text-base text-link-blue">Manage</span>
+        <Link to="/order/346374" className="text-base text-link-blue hover:underline">
+          Manage
+        </Link>
         <span className="text-sm text-text-subtle">{daysAgo}</span>
       </div>
     </div>
