@@ -1,7 +1,9 @@
 import { Link } from "react-router-dom";
+import { useState } from "react";
 import Header from "@/components/Header";
 import MainNavigation from "@/components/MainNavigation";
 import Sidebar from "@/components/Sidebar";
+import VehicleDetailsModal from "@/components/VehicleDetailsModal";
 
 interface OrderItem {
   eps: string;
@@ -21,6 +23,8 @@ interface OrderItem {
 }
 
 export default function OrderDetails() {
+  const [showVinModal, setShowVinModal] = useState(false);
+
   const orderItems: OrderItem[] = [
     {
       eps: "3645364",
@@ -202,7 +206,12 @@ export default function OrderDetails() {
               </div>
               <div>
                 <span className="text-text-subtle">VIN:</span>
-                <span className="ml-2 font-semibold">1FTYR1ZM7GK402839</span>
+                <button
+                  onClick={() => setShowVinModal(true)}
+                  className="ml-2 font-semibold text-link-blue hover:underline"
+                >
+                  1FTYR1ZM7GK402839
+                </button>
               </div>
               <div>
                 <span className="text-text-subtle">Buyer:</span>
@@ -569,6 +578,13 @@ export default function OrderDetails() {
           </div>
         </main>
       </div>
+
+      {/* Vehicle Details Modal */}
+      <VehicleDetailsModal
+        isOpen={showVinModal}
+        onClose={() => setShowVinModal(false)}
+        vin="1FTYR1ZM7KKA02839"
+      />
     </div>
   );
 }
